@@ -20,11 +20,11 @@ export const COMPANY = {
   tagline: "Dream it. Say it. Get it sorted.",
   email: "office@earthlink.org.uk",
   // Display formats
-  phone: "+44 7721 069 814", // International display (E.123 grouped)
-  phoneDomestic: "07721 069 814", // UK domestic display
+  phone: "+44 7448 620098", // International display (E.123 grouped)
+  phoneDomestic: "07448 620098", // UK domestic display
   // Machine-readable (E.164, no spaces) — use for tel:, WhatsApp APIs, schema.org
-  phoneHref: "+447721069814",
-  whatsapp: "447721069814",
+  phoneHref: "+447448620098",
+  whatsapp: "447448620098",
   address: {
     line1: "Unit 1 2 Fitzgerald House",
     line2: "Willowcourt Avenue",

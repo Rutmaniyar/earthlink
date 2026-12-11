@@ -395,7 +395,7 @@ function StonebridgePartnerPage() {
           ))}
         </ol>
 
-        <div className="mt-10 rounded-md border-l-4 border-brand bg-secondary/50 p-5 text-sm text-navy">
+        <div className="mt-10 rounded-md border hairline bg-secondary/50 p-5 text-sm text-navy">
           <strong className="text-navy-deep">Plain English:</strong> Earthlink is your education
           consultancy. Stonebridge is your UK visa service provider. The engagement letters, fees,
           cancellation and refund responsibility, complaints routes, and service responsibility
